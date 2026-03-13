@@ -5,21 +5,21 @@
 class Wakey < Formula
   desc "Keep your Mac awake by gently moving the cursor"
   homepage "https://github.com/Nitesh000/wakey"
-  version "0.0.1"
+  version "0.0.2"
   license "MIT"
   depends_on :macos
 
   on_intel do
-    url "https://github.com/Nitesh000/wakey/releases/download/v0.0.1/wakey_0.0.1_darwin_amd64.tar.gz"
-    sha256 "c409305ed83886074e2c5bc6d8acd3cfd206c32bd499e97602ac62237f4479af"
+    url "https://github.com/Nitesh000/wakey/releases/download/v0.0.2/wakey_0.0.2_darwin_amd64.tar.gz"
+    sha256 "0a6ec047ebb3d95e29dd8bd060db13010c1b34632a97e8e3f0915870fa99dcec"
 
     def install
       bin.install "wakey"
     end
   end
   on_arm do
-    url "https://github.com/Nitesh000/wakey/releases/download/v0.0.1/wakey_0.0.1_darwin_arm64.tar.gz"
-    sha256 "ddab6850fcc2dbed79fc20c659138b9e926a9d6cec5399d1d255219f72acbb95"
+    url "https://github.com/Nitesh000/wakey/releases/download/v0.0.2/wakey_0.0.2_darwin_arm64.tar.gz"
+    sha256 "238c7ba0ee717a78c65f4ca1aeb6544ae98dc4477e888195085872f0693fc023"
 
     def install
       bin.install "wakey"
